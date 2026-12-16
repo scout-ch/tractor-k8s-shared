@@ -31,7 +31,7 @@ spec:
           - "grafana.k8s.tractor.scout.ch"
         - "op": "replace"
           "path": "/spec/values/prometheus/ingress/enabled"
-          "value": true
+          "value": false
         - "op": "add"
           "path": "/spec/values/prometheus/ingress/hosts"
           "value":
